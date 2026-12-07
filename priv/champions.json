@@ -1331,6 +1331,17 @@
 		"name_ru": "Треш"
 	},
 	{
+		"id": 421,
+		"name": "Rek'Sai",
+		"key": "reksai",
+		"wrId": 10145,
+		"positions": ["jungle"],
+		"iconLink": "https://images.fearless-draft-wr.net/assets/champions/head-icons/10145.png",
+		"headImageLink": "https://images.fearless-draft-wr.net/assets/champions/head-images/v2/10145.png",
+		"splashArtLink": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/assets/characters/reksai/skins/base/images/reksai_splash_centered_0.jpg",
+		"name_ru": "Рек'Сай"
+	},
+	{
 		"id": 429,
 		"name": "Kalista",
 		"key": "kalista",
